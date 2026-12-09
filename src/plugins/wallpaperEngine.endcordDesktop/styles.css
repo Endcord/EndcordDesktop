@@ -1,0 +1,167 @@
+/* Over everything, as LiveWallpaper does, and never in the way of a click */
+#vc-wpe-container {
+    position: fixed;
+    inset: 0;
+    z-index: 2147483646;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.vc-wpe-media {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    object-fit: cover;
+    pointer-events: none;
+}
+
+.vc-wpe-paused {
+    transform: translateX(300vw);
+}
+
+.vc-wpe-current {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.vc-wpe-current-info {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.vc-wpe-current-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.vc-wpe-toolbar {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.vc-wpe-toggle {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    color: var(--text-muted);
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.vc-wpe-empty {
+    padding: 24px 0;
+    text-align: center;
+}
+
+.vc-wpe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 10px;
+}
+
+.vc-wpe-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 6px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background: var(--background-secondary);
+    color: var(--text-normal);
+    text-align: left;
+    cursor: pointer;
+}
+
+.vc-wpe-card:hover:not(:disabled) {
+    background: var(--background-modifier-hover);
+}
+
+.vc-wpe-selected {
+    border-color: var(--brand-500);
+}
+
+.vc-wpe-unsupported {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.vc-wpe-preview {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 4px;
+    background: var(--background-tertiary);
+}
+
+.vc-wpe-current-info .vc-wpe-preview {
+    width: 128px;
+    flex: none;
+}
+
+.vc-wpe-no-preview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+}
+
+.vc-wpe-type {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 1px 6px;
+    border-radius: 4px;
+    background: rgb(0 0 0 / 70%);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.vc-wpe-title {
+    overflow: hidden;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.vc-wpe-reason {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.vc-wpe-folders {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 16px;
+}
+
+.vc-wpe-folder {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 12px;
+}
+
+.vc-wpe-folder-path {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    color: var(--text-normal);
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.vc-wpe-folder-count {
+    flex: none;
+    color: var(--text-muted);
+}
